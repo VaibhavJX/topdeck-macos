@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleIdentifier</key><string>local.topdeck.mac</string>
+    <key>CFBundleName</key><string>Topdeck</string>
+    <key>CFBundleDisplayName</key><string>Topdeck</string>
+    <key>CFBundleExecutable</key><string>Topdeck</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>Topdeck</string>
+    <key>CFBundleShortVersionString</key><string>1.2</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>Topdeck uses the microphone when you start dictation.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>Interview transcribes audio playing on your Mac when you start listening.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Topdeck uses on-device speech recognition for dictation and interview transcripts.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>Topdeck displays today’s events after you connect Calendar.</string>
+    <key>NSRemindersFullAccessUsageDescription</key><string>Topdeck reads, creates, and completes reminders after you connect Reminders.</string>
+    <key>NSAppleEventsUsageDescription</key><string>Topdeck uses Automation to show and control playback in Music, Spotify, or your selected Brave tab.</string>
+</dict>
+</plist>
